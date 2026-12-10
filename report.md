@@ -1,9 +1,9 @@
 # TAICA GenAI final - storyAI
 
 
-Youtube Demo Link: https://youtu.be/vxwGIMK3wIM
+Youtube Demo Link: [https://youtu.be/vxwGIMK3wIM](https://youtu.be/vxwGIMK3wIM)
 
-Colab Link: https://colab.research.google.com/drive/1BFucMOkbHG5nyjQjdd9gEYiPaeyK-YEE?usp=sharing
+Colab Link: [https://colab.research.google.com/drive/1BFucMOkbHG5nyjQjdd9gEYiPaeyK-YEE?usp=sharing](https://colab.research.google.com/drive/1BFucMOkbHG5nyjQjdd9gEYiPaeyK-YEE?usp=sharing)
 
 
 
@@ -91,8 +91,9 @@ Colab Link: https://colab.research.google.com/drive/1BFucMOkbHG5nyjQjdd9gEYiPaey
 ### Demo 展示重點
 Demo 影片中展示故事設定輸入、Groq 文字與結構化故事生成、SD 模型插畫生成、封面與逐頁繪本排版、上一頁／下一頁閱讀，以及 PDF下載等主要功能。
 
-- **YouTube Demo：** https://youtu.be/vxwGIMK3wIM
-- **Colab 執行版本：** https://colab.research.google.com/drive/1BFucMOkbHG5nyjQjdd9gEYiPaeyK-YEE?usp=sharing
+- **YouTube Demo：** [https://youtu.be/vxwGIMK3wIM](https://youtu.be/vxwGIMK3wIM)
+
+- **Colab 執行版本：** [https://colab.research.google.com/drive/1BFucMOkbHG5nyjQjdd9gEYiPaeyK-YEE?usp=sharing](https://colab.research.google.com/drive/1BFucMOkbHG5nyjQjdd9gEYiPaeyK-YEE?usp=sharing)
 
 ## 四、專案最終成果
 - 已完成從使用者設定到故事文字、角色資料、插畫 Prompt、各頁插畫、圖文排版及互動閱讀的完整原型流程。
