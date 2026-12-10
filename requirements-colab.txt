@@ -1,0 +1,6 @@
+groq
+diffusers
+transformers
+accelerate
+safetensors
+pillow>=10
